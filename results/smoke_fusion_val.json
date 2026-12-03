@@ -1,0 +1,107 @@
+{
+  "run": "smoke_fusion",
+  "condition": "clean",
+  "split": "val",
+  "seed": 1234,
+  "git_commit": "unknown",
+  "command": "py -m tools.evaluate --checkpoint runs/smoke_fusion/best.pt --manifest data/v0.3_smoke/manifest.csv --split val --output results/smoke_fusion_val --condition clean --run-name smoke_fusion --seed 1234",
+  "checkpoint_sha256": "0ab792b4b49bc7f22b440a2461299970ded35a6d69fb8cc8b15fce9319cc09f3",
+  "n_samples": 243,
+  "threshold": 0.5,
+  "threshold_source": "checkpoint config",
+  "metrics": {
+    "roc_auc": 0.4843106995884774,
+    "average_precision": 0.8841256534960418,
+    "fpr_at_95tpr": 0.9629629629629629,
+    "accuracy": 0.8888888888888888,
+    "ece": 0.03451119111889189
+  },
+  "confidence_intervals": {
+    "method": "bootstrap",
+    "n_resamples": 1000,
+    "resample_unit": "source_id",
+    "roc_auc_ci95": [
+      0.45935785322359396,
+      0.477627743484225
+    ],
+    "ap_ci95": [
+      0.8712996435222805,
+      0.8834330466731206
+    ]
+  },
+  "breakdowns": {
+    "by_family": {
+      "diffusion-stego": {
+        "n": 162,
+        "n_covers": 27,
+        "roc_auc": 0.48010973936899864,
+        "ap": 0.8462423395294214
+      },
+      "steganogan": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 0.49691358024691357,
+        "ap": 0.682496357529295
+      }
+    },
+    "by_payload_bits": {
+      "32": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 0.48010973936899853,
+        "ap": 0.6566190485305596
+      },
+      "128": {
+        "n": 108,
+        "n_covers": 27,
+        "roc_auc": 0.4885116598079561,
+        "ap": 0.7994918734502364
+      },
+      "512": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 0.48010973936899853,
+        "ap": 0.6565388817837263
+      }
+    }
+  },
+  "reliability_data": {
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "mean_confidence": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.9234000800077807
+    ],
+    "fraction_positive": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.8888888888888888
+    ]
+  }
+}

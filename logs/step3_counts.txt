@@ -1,0 +1,4 @@
+split {'test': 9720, 'train': 45360, 'val': 9720}
+cover_source {'div2k': 28800, 'coco': 36000}
+family {'': 7200, 'steganogan': 14400, 'diffusion-stego': 43200}
+split x source {('test', 'div2k'): 4320, ('train', 'div2k'): 20160, ('val', 'div2k'): 4320, ('train', 'coco'): 25200, ('val', 'coco'): 5400, ('test', 'coco'): 5400}

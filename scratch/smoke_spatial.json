@@ -1,0 +1,14 @@
+{
+  "size": 128,
+  "max_video_frames": 16,
+  "max_audio_seconds": 30,
+  "sample_rate": 16000,
+  "batch_size": 8,
+  "epochs": 3,
+  "learning_rate": 0.001,
+  "seed": 1234,
+  "threshold": 0.5,
+  "branch": "spatial",
+  "dataset_version": "v0.3-generative-stego-full",
+  "note": "v0.3 step2 smoke: 3-epoch schedule"
+}

@@ -1,0 +1,121 @@
+{
+  "run": "v03_t1_spatial",
+  "condition": "clean",
+  "split": "test",
+  "seed": 1234,
+  "git_commit": "unknown",
+  "command": "py -m tools.evaluate --checkpoint runs/v03_t1_spatial/best.pt --manifest data/v0.3/manifest.csv --split test --output results/step5_v03_t1 --condition clean",
+  "checkpoint_sha256": "81745ed477d78753bbf71623bcee6b57651e9ceac7e68b0bbc1bd6eb4fa0d7a8",
+  "n_samples": 9711,
+  "threshold": 0.5,
+  "threshold_source": "checkpoint config",
+  "metrics": {
+    "roc_auc": 0.8302308113182753,
+    "average_precision": 0.9746927626953946,
+    "fpr_at_95tpr": 0.7571825764596849,
+    "accuracy": 0.8881680568427557,
+    "ece": 0.03078438456548801
+  },
+  "confidence_intervals": {
+    "method": "bootstrap",
+    "n_resamples": 1000,
+    "resample_unit": "source_id",
+    "roc_auc_ci95": [
+      0.8170024100133694,
+      0.8427204044415277
+    ],
+    "ap_ci95": [
+      0.9722584111236803,
+      0.9770367758164903
+    ]
+  },
+  "breakdowns": {
+    "by_family": {
+      "diffusion-stego": {
+        "n": 6474,
+        "n_covers": 1079,
+        "roc_auc": 0.7751104940185638,
+        "ap": 0.9458551747213723
+      },
+      "steganogan": {
+        "n": 2158,
+        "n_covers": 1079,
+        "roc_auc": 0.9955917632174094,
+        "ap": 0.9978014443303962
+      }
+    },
+    "by_payload_bits": {
+      "32": {
+        "n": 2158,
+        "n_covers": 1079,
+        "roc_auc": 0.7253264143764048,
+        "ap": 0.8160003317076003
+      },
+      "128": {
+        "n": 4316,
+        "n_covers": 1079,
+        "roc_auc": 0.8604426617856613,
+        "ap": 0.9637561694072043
+      },
+      "512": {
+        "n": 2158,
+        "n_covers": 1079,
+        "roc_auc": 0.8747115073253734,
+        "ap": 0.9188129531897045
+      }
+    },
+    "by_cover_source": {
+      "coco": {
+        "n": 4800,
+        "n_covers": 600,
+        "roc_auc": 0.8209772569444443,
+        "ap": 0.972431688891915
+      },
+      "div2k": {
+        "n": 3832,
+        "n_covers": 479,
+        "roc_auc": 0.8413181384321023,
+        "ap": 0.9771699095873492
+      }
+    }
+  },
+  "reliability_data": {
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "mean_confidence": [
+      null,
+      null,
+      null,
+      0.36048952117562294,
+      0.4613566261691016,
+      0.5646771886846521,
+      0.6563635797421468,
+      0.7597219260658805,
+      0.8594028273814267,
+      0.9667690439997689
+    ],
+    "fraction_positive": [
+      null,
+      null,
+      null,
+      0.0,
+      0.7027027027027027,
+      0.6043956043956044,
+      0.6016597510373444,
+      0.6598425196850394,
+      0.7675600739371534,
+      0.9680183626625861
+    ]
+  }
+}

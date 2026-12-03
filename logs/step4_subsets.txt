@@ -1,0 +1,8 @@
+scratch\manifest_ganonly.csv: 21600 rows {'test': 3240, 'train': 15120, 'val': 3240}
+scratch\manifest_diffonly.csv: 50400 rows {'test': 7560, 'train': 35280, 'val': 7560}
+scratch\manifest_div2k.csv: 28800 rows {'test': 4320, 'train': 20160, 'val': 4320}
+scratch\manifest_coco.csv: 36000 rows {'train': 25200, 'val': 5400, 'test': 5400}
+scratch\manifest_test_gan.csv: 3240 rows {'test': 3240}
+scratch\manifest_test_diff.csv: 7560 rows {'test': 7560}
+scratch\manifest_test_div2k.csv: 4320 rows {'test': 4320}
+scratch\manifest_test_coco.csv: 5400 rows {'test': 5400}

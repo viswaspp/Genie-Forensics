@@ -1,0 +1,107 @@
+{
+  "run": "seed777_spatial",
+  "condition": "clean",
+  "split": "test",
+  "seed": 777,
+  "git_commit": "unknown",
+  "command": "py -m tools.evaluate --checkpoint C:\\Users\\viswa\\Work\\GENIE\\genie-forensics\\runs\\seed777_spatial\\best.pt --manifest C:\\Users\\viswa\\Work\\GENIE\\genie-forensics\\data\\v0.3_smoke\\manifest.csv --split test --output C:\\Users\\viswa\\Work\\GENIE\\genie-forensics\\results\\seed777_spatial_clean --condition clean --run-name seed777_spatial --threshold 0.9083812237 --seed 777 --device cpu",
+  "checkpoint_sha256": "091698fe7745dd80ee15366b6b8664ac486645203ef4649d6d2f36b7b5792fa2",
+  "n_samples": 252,
+  "threshold": 0.9083812237,
+  "threshold_source": "cli --threshold",
+  "metrics": {
+    "roc_auc": 0.6758609693877551,
+    "average_precision": 0.9474750468255753,
+    "fpr_at_95tpr": 0.9285714285714286,
+    "accuracy": 0.3333333333333333,
+    "ece": 0.008172337497983666
+  },
+  "confidence_intervals": {
+    "method": "bootstrap",
+    "n_resamples": 1000,
+    "resample_unit": "source_id",
+    "roc_auc_ci95": [
+      0.6493901466836735,
+      0.7157366071428571
+    ],
+    "ap_ci95": [
+      0.9418412539688983,
+      0.9553118702946687
+    ]
+  },
+  "breakdowns": {
+    "by_family": {
+      "diffusion-stego": {
+        "n": 168,
+        "n_covers": 28,
+        "roc_auc": 0.5678146258503401,
+        "ap": 0.8721832875691821
+      },
+      "steganogan": {
+        "n": 56,
+        "n_covers": 28,
+        "roc_auc": 1.0,
+        "ap": 1.0000000000000002
+      }
+    },
+    "by_payload_bits": {
+      "32": {
+        "n": 56,
+        "n_covers": 28,
+        "roc_auc": 0.5822704081632654,
+        "ap": 0.712566348469595
+      },
+      "128": {
+        "n": 112,
+        "n_covers": 28,
+        "roc_auc": 0.7917729591836734,
+        "ap": 0.9457145632642646
+      },
+      "512": {
+        "n": 56,
+        "n_covers": 28,
+        "roc_auc": 0.5376275510204083,
+        "ap": 0.6873599436717645
+      }
+    }
+  },
+  "reliability_data": {
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "mean_confidence": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.8500441258050957,
+      0.9880700409412384
+    ],
+    "fraction_positive": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.8571428571428571,
+      1.0
+    ]
+  }
+}

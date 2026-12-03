@@ -1,0 +1,107 @@
+{
+  "run": "smoke_spatial",
+  "condition": "clean",
+  "split": "val",
+  "seed": 1234,
+  "git_commit": "unknown",
+  "command": "py -m tools.evaluate --checkpoint runs/smoke_spatial/best.pt --manifest data/v0.3_smoke/manifest.csv --split val --output results/smoke_spatial_val --condition clean --run-name smoke_spatial --seed 1234",
+  "checkpoint_sha256": "47167129c5a9e23fb3b670a25589f0519490f4d4e4b33c964c13495ace699f9c",
+  "n_samples": 243,
+  "threshold": 0.5,
+  "threshold_source": "checkpoint config",
+  "metrics": {
+    "roc_auc": 0.4826817558299039,
+    "average_precision": 0.8835394422629879,
+    "fpr_at_95tpr": 0.9629629629629629,
+    "accuracy": 0.8888888888888888,
+    "ece": 0.0478086243441076
+  },
+  "confidence_intervals": {
+    "method": "bootstrap",
+    "n_resamples": 1000,
+    "resample_unit": "source_id",
+    "roc_auc_ci95": [
+      0.45455675582990396,
+      0.4734224965706447
+    ],
+    "ap_ci95": [
+      0.8693075793257822,
+      0.882405676156634
+    ]
+  },
+  "breakdowns": {
+    "by_family": {
+      "diffusion-stego": {
+        "n": 162,
+        "n_covers": 27,
+        "roc_auc": 0.48148148148148145,
+        "ap": 0.8465925325023615
+      },
+      "steganogan": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 0.4862825788751714,
+        "ap": 0.6757155432220675
+      }
+    },
+    "by_payload_bits": {
+      "32": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 0.48148148148148145,
+        "ap": 0.6572400811691361
+      },
+      "128": {
+        "n": 108,
+        "n_covers": 27,
+        "roc_auc": 0.4838820301783264,
+        "ap": 0.7972166734590957
+      },
+      "512": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 0.48148148148148145,
+        "ap": 0.6571599144223028
+      }
+    }
+  },
+  "reliability_data": {
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "mean_confidence": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.9366975132329964
+    ],
+    "fraction_positive": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.8888888888888888
+    ]
+  }
+}

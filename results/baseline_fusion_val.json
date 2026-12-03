@@ -1,0 +1,107 @@
+{
+  "run": "baseline_fusion",
+  "condition": "clean",
+  "split": "val",
+  "seed": 1234,
+  "git_commit": "unknown",
+  "command": "py -m tools.evaluate --checkpoint runs/baseline_fusion/best.pt --manifest data/v0.3_smoke/manifest.csv --split val --output results/baseline_fusion_val --condition clean --run-name baseline_fusion --seed 1234 --device cpu",
+  "checkpoint_sha256": "5812a4d6312d592312d1e72191049563495d8a0623dadddd41f9a273d5d58740",
+  "n_samples": 243,
+  "threshold": 0.5,
+  "threshold_source": "checkpoint config",
+  "metrics": {
+    "roc_auc": 0.797153635116598,
+    "average_precision": 0.9698917350041929,
+    "fpr_at_95tpr": 0.9259259259259259,
+    "accuracy": 0.8888888888888888,
+    "ece": 0.033820665177003835
+  },
+  "confidence_intervals": {
+    "method": "bootstrap",
+    "n_resamples": 1000,
+    "resample_unit": "source_id",
+    "roc_auc_ci95": [
+      0.7563271604938271,
+      0.869011488340192
+    ],
+    "ap_ci95": [
+      0.963760383988399,
+      0.9807256273825383
+    ]
+  },
+  "breakdowns": {
+    "by_family": {
+      "diffusion-stego": {
+        "n": 162,
+        "n_covers": 27,
+        "roc_auc": 0.7295381801554641,
+        "ap": 0.9393498345447033
+      },
+      "steganogan": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 1.0,
+        "ap": 0.9999999999999999
+      }
+    },
+    "by_payload_bits": {
+      "32": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 0.770233196159122,
+        "ap": 0.8727069881655191
+      },
+      "128": {
+        "n": 108,
+        "n_covers": 27,
+        "roc_auc": 0.8854595336076817,
+        "ap": 0.9713130065363218
+      },
+      "512": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 0.6474622770919067,
+        "ap": 0.7759172139638629
+      }
+    }
+  },
+  "reliability_data": {
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "mean_confidence": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.6948278844356537,
+      0.7534338001693998,
+      0.8531634793395088,
+      0.9673048977804656
+    ],
+    "fraction_positive": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.5,
+      0.7142857142857143,
+      0.9047619047619048,
+      0.9801980198019802
+    ]
+  }
+}

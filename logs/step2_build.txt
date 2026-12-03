@@ -1,0 +1,17 @@
+Cover sources: ['div2k', 'coco']
+Output dir   : C:\Users\viswa\Work\GENIE\genie-forensics\data\v0.3_200
+Limit        : all
+Limit/source : 100
+Seed         : 1234
+Size         : 128×128
+Crops/cover  : 4
+
+Dataset build complete
+  Cover sources   : ['coco', 'div2k']
+  Total rows      : 7200
+  Covers          : 800
+  GAN stego       : 1600
+  Diffusion stego : 4800
+  Train rows      : 5040
+  Val rows        : 1080
+  Test rows       : 1080

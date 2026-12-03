@@ -1,0 +1,107 @@
+{
+  "run": "seed2025_spatial",
+  "condition": "clean",
+  "split": "test",
+  "seed": 2025,
+  "git_commit": "unknown",
+  "command": "py -m tools.evaluate --checkpoint C:\\Users\\viswa\\Work\\GENIE\\genie-forensics\\runs\\seed2025_spatial\\best.pt --manifest C:\\Users\\viswa\\Work\\GENIE\\genie-forensics\\data\\v0.3_smoke\\manifest.csv --split test --output C:\\Users\\viswa\\Work\\GENIE\\genie-forensics\\results\\seed2025_spatial_clean --condition clean --run-name seed2025_spatial --threshold 0.8653537035 --seed 2025 --device cpu",
+  "checkpoint_sha256": "84bb2c0f4d5589c8b4d50054bf80060db7b5fe88bfe2c9bfa1b34061a3b9be61",
+  "n_samples": 252,
+  "threshold": 0.8653537035,
+  "threshold_source": "cli --threshold",
+  "metrics": {
+    "roc_auc": 0.7700892857142857,
+    "average_precision": 0.9644128359748332,
+    "fpr_at_95tpr": 0.75,
+    "accuracy": 0.4523809523809524,
+    "ece": 0.04733035394123625
+  },
+  "confidence_intervals": {
+    "method": "bootstrap",
+    "n_resamples": 1000,
+    "resample_unit": "source_id",
+    "roc_auc_ci95": [
+      0.7335738201530612,
+      0.8303651147959183
+    ],
+    "ap_ci95": [
+      0.9577870843492725,
+      0.9760831803996473
+    ]
+  },
+  "breakdowns": {
+    "by_family": {
+      "diffusion-stego": {
+        "n": 168,
+        "n_covers": 28,
+        "roc_auc": 0.6947278911564626,
+        "ap": 0.922924270723257
+      },
+      "steganogan": {
+        "n": 56,
+        "n_covers": 28,
+        "roc_auc": 0.9961734693877551,
+        "ap": 0.9980321422684701
+      }
+    },
+    "by_payload_bits": {
+      "32": {
+        "n": 56,
+        "n_covers": 28,
+        "roc_auc": 0.7353316326530612,
+        "ap": 0.8282107806211937
+      },
+      "128": {
+        "n": 112,
+        "n_covers": 28,
+        "roc_auc": 0.8644770408163265,
+        "ap": 0.964626411838094
+      },
+      "512": {
+        "n": 56,
+        "n_covers": 28,
+        "roc_auc": 0.6160714285714286,
+        "ap": 0.7598625289924473
+      }
+    }
+  },
+  "reliability_data": {
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "mean_confidence": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.6918462629501636,
+      0.7522806436927231,
+      0.8384772421735706,
+      0.984943263892886
+    ],
+    "fraction_positive": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.6923076923076923,
+      0.8024691358024691,
+      0.9545454545454546,
+      0.9873417721518988
+    ]
+  }
+}

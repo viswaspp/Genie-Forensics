@@ -1,0 +1,30 @@
+{
+  "calibrated_thresholds": {
+    "rs": {
+      "threshold": 0.01,
+      "accuracy": 0.5
+    },
+    "spa": {
+      "threshold": 0.0397,
+      "accuracy": 0.6417
+    },
+    "pvd": {
+      "threshold": 0.9504,
+      "accuracy": 0.525
+    },
+    "dct_chi": {
+      "threshold": 0.01,
+      "accuracy": 0.5
+    },
+    "calib_dct": {
+      "threshold": 0.2476,
+      "accuracy": 0.9083
+    },
+    "blockiness": {
+      "threshold": 0.307,
+      "accuracy": 0.5583
+    }
+  },
+  "optimal_min_votes": 3,
+  "best_ensemble_accuracy": 0.8083
+}

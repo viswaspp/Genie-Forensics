@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\viswa\Work\GENIE\genie-forensics\src\genie\cli.py", line 125, in <module>
+    main()
+  File "C:\Users\viswa\Work\GENIE\genie-forensics\src\genie\cli.py", line 58, in main
+    train(args.manifest, args.config, args.output, args.device)
+  File "C:\Users\viswa\Work\GENIE\genie-forensics\src\genie\training.py", line 84, in train
+    rows = manifest(manifest_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\viswa\Work\GENIE\genie-forensics\src\genie\data.py", line 35, in manifest
+    actual = digest(row["path"])
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\viswa\Work\GENIE\genie-forensics\src\genie\common.py", line 17, in digest
+    with open(path, "rb") as stream:
+         ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\viswa\\Work\\GENIE\\genie-forensics\\data\\v0.3\\covers\\div2k\\0115_c2_cover.png'

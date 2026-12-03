@@ -1,0 +1,16 @@
+Cover sources: ['unknown']
+Output dir   : C:\Users\viswa\Work\GENIE\genie-forensics\scratch\tmp_crop
+Limit        : 9
+Seed         : 1234
+Size         : 64×64
+Crops/cover  : 4
+
+Dataset build complete
+  Cover sources   : ['unknown']
+  Total rows      : 324
+  Covers          : 36
+  GAN stego       : 72
+  Diffusion stego : 216
+  Train rows      : 216
+  Val rows        : 36
+  Test rows       : 72

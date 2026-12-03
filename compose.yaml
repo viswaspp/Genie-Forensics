@@ -1,0 +1,21 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      GENIE_API_TOKEN: ${GENIE_API_TOKEN:?Set a random API token}
+      GENIE_CHECKPOINT: /models/best.pt
+      GENIE_WORK: /app/work
+    volumes:
+      - ./runs/baseline:/models:ro
+      - genie-work:/app/work
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    read_only: true
+    tmpfs: [/tmp]
+    mem_limit: 4g
+    cpus: 2
+    pids_limit: 128
+volumes:
+  genie-work:

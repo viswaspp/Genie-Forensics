@@ -1,0 +1,2 @@
+Selected 1000 images from data\val2017\val2017 (seed 1234) into data\coco_1000
+First: 000000000285.jpg  Last: 000000581615.jpg

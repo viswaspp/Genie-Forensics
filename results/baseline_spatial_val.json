@@ -1,0 +1,107 @@
+{
+  "run": "baseline_spatial",
+  "condition": "clean",
+  "split": "val",
+  "seed": 1234,
+  "git_commit": "unknown",
+  "command": "py -m tools.evaluate --checkpoint runs/baseline_spatial/best.pt --manifest data/v0.3_smoke/manifest.csv --split val --output results/baseline_spatial_val --condition clean --run-name baseline_spatial --seed 1234 --device cpu",
+  "checkpoint_sha256": "a40693a4edb93b40a7bc83acf9fcc04e18149f6b1b50d4105ab5e633f9532e3b",
+  "n_samples": 243,
+  "threshold": 0.5,
+  "threshold_source": "checkpoint config",
+  "metrics": {
+    "roc_auc": 0.796639231824417,
+    "average_precision": 0.9691332159539476,
+    "fpr_at_95tpr": 0.8148148148148148,
+    "accuracy": 0.8888888888888888,
+    "ece": 0.034888079136977945
+  },
+  "confidence_intervals": {
+    "method": "bootstrap",
+    "n_resamples": 1000,
+    "resample_unit": "source_id",
+    "roc_auc_ci95": [
+      0.7563185871056243,
+      0.8640346364883402
+    ],
+    "ap_ci95": [
+      0.9630556487841485,
+      0.9801627696839572
+    ]
+  },
+  "breakdowns": {
+    "by_family": {
+      "diffusion-stego": {
+        "n": 162,
+        "n_covers": 27,
+        "roc_auc": 0.7288523090992227,
+        "ap": 0.9360665659343334
+      },
+      "steganogan": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 1.0,
+        "ap": 0.9999999999999999
+      }
+    },
+    "by_payload_bits": {
+      "32": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 0.7716049382716049,
+        "ap": 0.8644099478850384
+      },
+      "128": {
+        "n": 108,
+        "n_covers": 27,
+        "roc_auc": 0.8864883401920439,
+        "ap": 0.9708777952177646
+      },
+      "512": {
+        "n": 54,
+        "n_covers": 27,
+        "roc_auc": 0.6419753086419753,
+        "ap": 0.767653371459493
+      }
+    }
+  },
+  "reliability_data": {
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "mean_confidence": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.7887512170351468,
+      0.8644632041454315,
+      0.9606975819915533
+    ],
+    "fraction_positive": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.7692307692307693,
+      0.7571428571428571,
+      0.95625
+    ]
+  }
+}

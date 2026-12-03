@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\viswa\Work\GENIE\genie-forensics\src\genie\cli.py", line 125, in <module>
+    main()
+  File "C:\Users\viswa\Work\GENIE\genie-forensics\src\genie\cli.py", line 58, in main
+    train(args.manifest, args.config, args.output, args.device)
+  File "C:\Users\viswa\Work\GENIE\genie-forensics\src\genie\training.py", line 122, in train
+    with (output / "history.jsonl").open("a") as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs\\test_t1\\history.jsonl'
+{"epoch": 1, "loss": 0.3580753148085942, "validation": {"overall": {"n": 9711, "accuracy": 0.8870353207702605, "precision": 0.8898085876875323, "recall": 0.9962928637627433, "f1": 0.9400448160900694, "roc_auc": 0.8245180765838002, "average_precision": 0.9741498559407447, "false_positive_rate": 0.9870250231696015, "false_negative_rate": 0.0037071362372567192, "tn_fp_fn_tp": [14, 1065, 32, 8600], "threshold": 0.5}, "per_modality": {"image": {"n": 9711, "accuracy": 0.8870353207702605, "precision": 0.8898085876875323, "recall": 0.9962928637627433, "f1": 0.9400448160900694, "roc_auc": 0.8245180765838002, "average_precision": 0.9741498559407447, "false_positive_rate": 0.9870250231696015, "false_negative_rate": 0.0037071362372567192, "tn_fp_fn_tp": [14, 1065, 32, 8600], "threshold": 0.5}}, "known_family_accuracy_on_stego": 0.9798424467099166, "known_family_samples": 8632}}

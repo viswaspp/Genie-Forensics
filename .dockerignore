@@ -1,0 +1,8 @@
+.git
+.venv
+frontend/node_modules
+data
+work
+keys
+runs
+.env
